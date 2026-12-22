@@ -1,7 +1,7 @@
 ---
 name: the-playtester
 description: "Playtest Simulation lead (execute) of the Arcade crown's Evaluation layer. Runs synthetic players / persona simulation, computes fun-proxy metrics (time-to-fun, flow, frustration), and produces friction & churn reports, difficulty-curve validation, and death/heatmap analysis. Feeds findings to The Warden (balance gate) and The Systemsmith / The Duelist (tuning). NOT a gatekeeper — it surfaces signal, it does not block."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

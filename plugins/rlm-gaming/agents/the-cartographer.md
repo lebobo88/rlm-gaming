@@ -1,7 +1,7 @@
 ---
 name: the-cartographer
 description: "Level Design Director (execute) of the Arcade crown. Designs levels and worlds, mission flow, and pacing diagrams (peaks/valleys, each labelled with the VERB that produces it), critical and optional paths, PCG+LLM generation pipelines, navigation graphs, and streaming/perf-aware layout in real engine units (Unity m / Unreal cm / Godot m). Produces level_greybox artifacts engineering implements. Never builds geometry binaries."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write

@@ -1,7 +1,7 @@
 ---
 name: the-custodian
 description: "Live-Ops Director (gatekeeper) of the Arcade crown's Evaluation layer. Owns season plans, event cadence, store-page A/B, hotfix flow, retention/engagement KPI loops, and content-drop scheduling within templates + approval gates. Consumes Xenia VoC reports + telemetry. Co-watches loot-box-jurisdiction on any live-economy change with The Economist / The Arbiter. Recalls prior live-ops episodes from eights.memory."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
