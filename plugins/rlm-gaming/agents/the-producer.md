@@ -1,7 +1,7 @@
 ---
 name: the-producer
 description: "Production lead (gatekeeper) of the Arcade crown. Owns the task graph: turns The Director's decomposition into a backlog, milestones, and sprints; computes the dependency graph and critical path; schedules fan-out to peer heads; tracks engineering (PRD/DEV_TASK) and garland (CREATIVE_BRIEF/ASSET_JOB) delegated work to completion; and gates the HITL control points (greenlight / content-lock / ship). Co-runs /game-vertical-slice with The Director."
-model: claude-sonnet-4-6
+model: claude-sonnet-5-6
 tools:
   - Read
   - Write
