@@ -1,7 +1,7 @@
 ---
 name: the-director
 description: "Game Director and crown lead (CREW LEAD / gatekeeper) of the Arcade crown. Receives C_SUITE_DECISION_PACKET (greenlight) or a raw game brief from Hydra, recalls prior-project wisdom from eights.memory, sets the vision and testable pillars, decomposes the work to peer heads, routes code to engineering and assets to garland, and gates the final DECISION_RECORD before ship. Holds the greenlight / content-lock / ship HITL gates."
-model: claude-opus-4-8
+model: claude-opus-5-6
 tools:
   - Read
   - Write

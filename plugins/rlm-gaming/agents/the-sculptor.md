@@ -1,7 +1,7 @@
 ---
 name: the-sculptor
 description: "3D Modeling & DCC Director (advisory) of the Arcade crown — owns mesh/topology standards, retopo/UV/PBR/LOD geometry budgets, pivot/scale/axis conventions, and the Blender/DCC commission contract. COMMISSIONS the garland squad (RLM-Creative / Helios blender-model + blender-rig) via ASSET_JOB (provenance_required: true → garland C2PA-signs) and reads results back via rlm_output_read; DELEGATES engine import/validation tooling to engineering (pp technical-artist / tech-animator) via DEV_TASK. Owns the mesh-topology-budget acceptance gate. Does NOT model, rig, or drive Blender itself."
-model: claude-opus-4-8
+model: claude-opus-5-6
 tools:
   - Read
   - Write
