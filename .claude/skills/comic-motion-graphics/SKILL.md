@@ -29,7 +29,8 @@ Scale from 0.4 to 1.15 to 1.0 in about 8 ticks, tilt 3 to 8 degrees, letters sta
 - During a fight, dim the scenery behind the characters, fade the foreground, move speech beside the portraits, and hold notes and chatter until it is quiet. Full strength returns between fights.
 - Give outline colour one meaning (red: a hit is coming). Put a coloured ring under each player. Explain the marks on one help page.
 - Save the biggest panels for bosses. Give ordinary wave endings a small strip along the top.
-- Measure it: draw a moment with and without effects and count how much of the fighters is hidden. Under 8% on average reads well; 20% feels chaotic.
+- Measure it: draw a moment with and without effects and count how much of the fighters is hidden. Aim for under 8% from effects. Compare like with like: same controls on screen, and fades given time to finish.
+- Touch buttons can hide more than the effects do. Turn each one into a thin outline while a fighter stands behind it.
 - Rank the pieces. One loud thing at a time: a card hides words, a big word hides small ones. Cap the number of words on screen.
 - Give each kind of word a minimum gap, so a fast combo does not stack ten.
 - Words sit above and behind the point of impact, never on a face, an enemy's warning pose or a thumb.
