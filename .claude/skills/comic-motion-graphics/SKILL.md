@@ -25,6 +25,11 @@ The page reacts to the fight. Every graphic answers one question for the player:
 Scale from 0.4 to 1.15 to 1.0 in about 8 ticks, tilt 3 to 8 degrees, letters staggered by one tick, hold, then leave fast. Entrances slower than 12 ticks feel late to the hit.
 
 ## Keep it readable
+- The fighters win the space. Draw words behind the characters and above their heads. Three words at most; a loud one clears quiet ones.
+- During a fight, dim the scenery behind the characters, fade the foreground, move speech beside the portraits, and hold notes and chatter until it is quiet. Full strength returns between fights.
+- Give outline colour one meaning (red: a hit is coming). Put a coloured ring under each player. Explain the marks on one help page.
+- Save the biggest panels for bosses. Give ordinary wave endings a small strip along the top.
+- Measure it: draw a moment with and without effects and count how much of the fighters is hidden. Under 8% on average reads well; 20% feels chaotic.
 - Rank the pieces. One loud thing at a time: a card hides words, a big word hides small ones. Cap the number of words on screen.
 - Give each kind of word a minimum gap, so a fast combo does not stack ten.
 - Words sit above and behind the point of impact, never on a face, an enemy's warning pose or a thumb.

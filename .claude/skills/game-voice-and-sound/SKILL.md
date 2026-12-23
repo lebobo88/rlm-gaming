@@ -31,6 +31,11 @@ Generate once, keep the original takes in the repository, ship ordinary audio fi
 - Replace what the player hears most (heavy hits, knockouts, breaking things). Quick interface ticks are often better synthesised.
 - Ambience: 15 seconds, end cross-faded into the start, mixed so quietly it is missed only when gone.
 
+## Music
+- Ask for real instruments, a tempo, "no fade out" and what it must not sound like. One shared band across the game, one twist per level.
+- Order about 80 seconds. Find the loop by matching the end of the song to an earlier bar, melt 90 ms across the join, and store where it jumps back to, so the opening plays once.
+- Check loudness (about -14 LUFS), the jump in level over the join, gaps and total size.
+
 ## Playing it
 - One speaker at a time. Rank lines: 0 chatter (dropped if anyone speaks), 1 matters in the fight, 2 story, boss and announcer (cuts in, or waits its turn).
 - Music steps back about 7 dB for story and 3 dB for chatter, fast down and slow up.
