@@ -28,6 +28,14 @@ description: "Build, check and deliver a Godot Android APK from a headless Linux
 - Fake touches through `InputEventScreenTouch`.
 - Software drawing says nothing about phone speed. Report draw calls and script time, and say phone speed is unknown.
 
+## Android features Godot lacks (Bluetooth and the like)
+- Write a small v2 plugin: a `GodotPlugin` class, a manifest with the `org.godotengine.plugin.v2.<Name>` entry, packed as an `.aar`, handed over by an `EditorExportPlugin`. `javac` against `android.jar` and the template's own library is enough; no Android Studio project needed.
+- It needs the Gradle build: unpack `android_source.zip` from the export templates to `android/build` and set `use_gradle_build`. Set `compress_native_libraries` or the package grows a lot.
+- Keep the plugin free of game rules, and hand it to the game as an object so tests can pass a stand-in.
+- Bluetooth: Android 12+ needs CONNECT, SCAN (`neverForLocation`) and ADVERTISE. Older versions need location to search, so send players to pair in Settings instead.
+- A receiver for Bluetooth broadcasts must be `RECEIVER_EXPORTED`. Bluetooth is not the system user, and a closed receiver silently hears nothing.
+- Check the finished package for the plugin's class, its manifest entry and exactly the permissions you meant.
+
 ## Traps
 - `add_child` inside `_notification` (Back button) fails silently. Defer it.
 - One-line `if a: x; if b: y; z` puts `z` in the second `if`.

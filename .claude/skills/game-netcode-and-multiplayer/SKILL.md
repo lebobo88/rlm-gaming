@@ -59,6 +59,20 @@ Most online action games = **client-prediction + server-reconciliation for the
 local player + snapshot interpolation for remote players + server lag compensation
 for hit validation.** State the combination explicitly.
 
+## Small co-op between two devices (Bluetooth or local network)
+
+For two friends in one room, lockstep is usually the smallest job: both run the whole game and send only controls. No server, no replication code.
+
+- **Rule code must be repeatable.** One seeded generator for rules, another for looks. No settings, screen size, clock or raw device input inside the rules. `sin`, `cos` and `pow` can differ between platforms: round their results or use tables.
+- **Agree at every start.** At each level start, exchange seed, level, scores, lives, health and difficulty, and clear buffered input. A press left over from a menu or minigame lands on one side only.
+- **Agree on the view.** If the view width affects spawning or limits, use the smaller of the two.
+- **Adjust the input delay.** Measure how many of your controls are waiting on the other side; send earlier when late, hold a frame when ahead.
+- **Compare and repair.** Compare a hash of the state about twice a second. On a difference, one side sends a snapshot and both restart from a safe point.
+- **Plan the human cases:** pause for both, a friend who goes quiet (wait, play on alone, leave), a friend who leaves, different game versions.
+- **Treat incoming bytes as hostile:** cap lengths, clamp numbers, clean names, never decode objects.
+
+Test it without devices: two processes over a loopback socket, bots that touch only the controls, a hash at every tick. Log the full state, not only the hash, to see which value differs first. Run it across two operating systems too. Count repairs as failures, or self-repair hides real bugs. A loopback test says nothing about the radio.
+
 ## Per-engine mapping
 
 - **Unreal Engine 5** — Actor `Replication` + RPCs (`Server`/`Client`/`Multicast`),
