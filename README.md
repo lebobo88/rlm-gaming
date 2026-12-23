@@ -24,8 +24,8 @@ foundational design rationale is in the [Blueprint document](./Blueprint%20for%2
 3. [Capabilities](#3-capabilities)
 4. [The five studio layers](#4-the-five-studio-layers)
 5. [The roster — 20 heads](#5-the-roster--20-heads)
-6. [Skills (16)](#6-skills-16)
-7. [Commands (9)](#7-commands-9)
+6. [Skills (21)](#6-skills-21)
+7. [Commands (10)](#7-commands-10)
 8. [Gates & HITL control points](#8-gates--hitl-control-points)
 9. [Usage](#9-usage)
 10. [How it ties into the Hydra ecosystem](#10-how-it-ties-into-the-hydra-ecosystem)
@@ -163,9 +163,19 @@ security gate is **The Sentinel**.
 | **The Arbiter** | `the-arbiter` | gatekeeper | Opus 4.8 | Age ratings (ESRB/PEGI/IARC/CERO/USK), platform cert readiness (TRC/XR/Lotcheck/Steamworks/App review), loot-box jurisdiction, CVAA. |
 | **The Sentinel** | `the-sentinel` | gatekeeper · Cerberus-equiv | Opus 4.8 | Server-authority & fair-play, anti-cheat (EAC/BattlEye/VAC/Ricochet), exploit threat models, gen-AI asset provenance. The venom gate for shipping. |
 
+### Workshop agents
+Not heads of the crown. These four build small 2D games directly in the session, through [`/game-build-2d`](./.claude/commands/game-build-2d.md).
+
+| Agent | Does |
+|---|---|
+| `gameplay-engineer` | Rules, enemies, bosses, partner AI, touch input |
+| `ink-artist` | Characters, expressions, sound words, cards, transitions, all from code |
+| `world-artist` | Living, reactive streets and backdrops from code |
+| `brawler-tester` | Unit tests, bots, fake fingers, screenshots, package checks; reports, never fixes |
+
 > See [`/game-roster`](./.claude/commands/game-roster.md) to print this live in a session.
 
-## 6. Skills (16)
+## 6. Skills (21)
 
 Skills are the reusable design playbooks the heads read before composing an
 artifact. All live under [`.claude/skills/`](./.claude/skills/).
@@ -188,8 +198,13 @@ artifact. All live under [`.claude/skills/`](./.claude/skills/).
 | `game-liveops-and-telemetry` | The Custodian | Season/event plans, content-drop schedule, store A/B tests, hotfix runbook, retention-KPI spec |
 | `game-security-and-anticheat` | The Sentinel | Server-authority matrix, game threat model, anti-cheat plan, secure-RNG spec, report/ban pipeline |
 | `game-studio-pipeline` | The Director, The Producer | The five-layer flow + the exact cross-squad delegation contract (which envelope goes where) |
+| `beat-em-up-combat` | workshop: gameplay-engineer, brawler-tester | Starting numbers, crowd and fairness rules, touch and bot tests for belt-scrolling brawlers |
+| `comic-ink-pipeline` | workshop: ink-artist, world-artist | Cel-shaded comic characters and streets made in code: vector ink rigs, flat colour, print dots, checks |
+| `smooth-2d-animation` | workshop: all builders | Motion blended between rules ticks for 60/90/120 Hz, snap and settle poses, springs, micro animation |
+| `comic-motion-graphics` | workshop: ink-artist | Sound words, bursts, close-up panels, cards and wipes, with readability and flash limits |
+| `godot-android-cloud-build` | workshop: brawler-tester | Headless Godot Android export, signing, package checks, screenshots without a screen |
 
-## 7. Commands (9)
+## 7. Commands (10)
 
 Studio slash-commands under [`.claude/commands/`](./.claude/commands/):
 
@@ -203,6 +218,7 @@ Studio slash-commands under [`.claude/commands/`](./.claude/commands/):
 | [`/game-balance-pass`](./.claude/commands/game-balance-pass.md) | The Warden + The Playtester run synthetic playtest + balance Monte-Carlo, then route tuning to design heads with an accessibility check |
 | [`/game-cert-review`](./.claude/commands/game-cert-review.md) | The Arbiter-led ratings + platform-cert gate: content inventory, IARC map, feasibility, per-platform TRC, loot-box jurisdiction, submission HITL |
 | [`/game-asset-3d`](./.claude/commands/game-asset-3d.md) | The Sculptor-led 3D asset flow: DCC contract → commission garland blender-model/blender-rig (blender-mcp) → `mesh-topology-budget` + `rig-quality` → C2PA provenance → `DECISION_RECORD` |
+| [`/game-build-2d`](./.claude/commands/game-build-2d.md) | Build or refresh a small 2D game end to end with the workshop agents: research → plan file → sample → parallel build → look → prove → signed package |
 | [`/game-roster`](./.claude/commands/game-roster.md) | Print the Arcade pantheon — all 20 heads by layer with name, slug, tier, charter, and gate. Read-only. |
 
 ## 8. Gates & HITL control points
@@ -451,9 +467,9 @@ rlm-gaming/
 │   ├── plugin.json                 ← plugin id `rlm-gaming` v0.1.0 (declares 20 agents + skills + commands)
 │   └── marketplace.json            ← local marketplace wrapper `rlm-gaming-local`
 └── .claude/
-    ├── agents/                     ← 20 Arcade heads (the-director.md … the-sentinel.md)
-    ├── skills/                     ← 14 design playbooks (game-vision-and-pillars/ … game-studio-pipeline/)
-    └── commands/                   ← 8 studio commands (game-studio.md … game-roster.md)
+    ├── agents/                     ← 20 Arcade heads + 4 workshop agents
+    ├── skills/                     ← 16 design playbooks + 5 build playbooks
+    └── commands/                   ← 10 studio commands
 ```
 
 ## 14. Roadmap
