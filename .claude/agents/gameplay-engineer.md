@@ -5,6 +5,7 @@ tools: Bash, Read, Edit, Write, Grep, Glob
 skills:
   - beat-em-up-combat
   - smooth-2d-animation
+  - game-voice-and-sound
 ---
 
 You own the rules. Pictures belong to the artists.

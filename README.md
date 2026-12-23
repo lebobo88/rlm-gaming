@@ -24,7 +24,7 @@ foundational design rationale is in the [Blueprint document](./Blueprint%20for%2
 3. [Capabilities](#3-capabilities)
 4. [The five studio layers](#4-the-five-studio-layers)
 5. [The roster — 20 heads](#5-the-roster--20-heads)
-6. [Skills (21)](#6-skills-21)
+6. [Skills (22)](#6-skills-22)
 7. [Commands (10)](#7-commands-10)
 8. [Gates & HITL control points](#8-gates--hitl-control-points)
 9. [Usage](#9-usage)
@@ -175,7 +175,7 @@ Not heads of the crown. These four build small 2D games directly in the session,
 
 > See [`/game-roster`](./.claude/commands/game-roster.md) to print this live in a session.
 
-## 6. Skills (21)
+## 6. Skills (22)
 
 Skills are the reusable design playbooks the heads read before composing an
 artifact. All live under [`.claude/skills/`](./.claude/skills/).
@@ -202,6 +202,7 @@ artifact. All live under [`.claude/skills/`](./.claude/skills/).
 | `comic-ink-pipeline` | workshop: ink-artist, world-artist | Cel-shaded comic characters and streets made in code: vector ink rigs, flat colour, print dots, checks |
 | `smooth-2d-animation` | workshop: all builders | Motion blended between rules ticks for 60/90/120 Hz, snap and settle poses, springs, micro animation |
 | `comic-motion-graphics` | workshop: ink-artist | Sound words, bursts, close-up panels, cards and wipes, with readability and flash limits |
+| `game-voice-and-sound` | workshop: gameplay-engineer | Generated voices, effects and ambience for offline games: casting, cutting, levelling, checks without ears, playback rules |
 | `godot-android-cloud-build` | workshop: brawler-tester | Headless Godot Android export, signing, package checks, screenshots without a screen |
 
 ## 7. Commands (10)
@@ -468,7 +469,7 @@ rlm-gaming/
 │   └── marketplace.json            ← local marketplace wrapper `rlm-gaming-local`
 └── .claude/
     ├── agents/                     ← 20 Arcade heads + 4 workshop agents
-    ├── skills/                     ← 16 design playbooks + 5 build playbooks
+    ├── skills/                     ← 16 design playbooks + 6 build playbooks
     └── commands/                   ← 10 studio commands
 ```
 
