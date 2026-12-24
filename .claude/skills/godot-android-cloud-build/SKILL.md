@@ -37,6 +37,9 @@ description: "Build, check and deliver a Godot Android APK from a headless Linux
 - Check the finished package for the plugin's class, its manifest entry and exactly the permissions you meant.
 
 ## Traps
+- A failed import is silent for ever: the `.import` file says `valid=false`, the game loads nothing, the export does not complain. Before each build, look for `valid=false` and for imported paths that do not exist; delete those `.import` files and import again. Never run two imports at once on one project.
+- Look at every new screen at the narrowest shape (16:9 or 4:3) as well as a long phone. Fixed offsets from the middle fall off the edge.
+- Read a save file as if a stranger wrote it: check each type, clamp each number, drop the rest. Test with nulls, wrong types and half a file.
 - `add_child` inside `_notification` (Back button) fails silently. Defer it.
 - One-line `if a: x; if b: y; z` puts `z` in the second `if`.
 - Class names load late in `-s` scripts; use `load("res://...")`.
